@@ -48,7 +48,7 @@ Keep in mind:
 * Samples will only be aggregated with other samples that share the same parent.
 * Aggregation is achieved by doing a linear search over already pushed samples. When using aggregate samples, keep the sibling count low.
 * The start and end points on the timeline for aggregate samples represents the entire duration of all aggregated samples.
-Non-aggregate samples in between this will be hidden.
+Non-aggregate samples in between this will be hidden (they will still be visible in the sample view, however).
 
 ---
 ### 2015/11/14
