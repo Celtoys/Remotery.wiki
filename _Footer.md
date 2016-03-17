@@ -1,3 +1,1 @@
-
-***
-r e m o t e r y
+<p align="center">r e m o t e r y</p>
